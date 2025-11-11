@@ -1,0 +1,139 @@
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.Properties.Resources.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\bin\Debug\CapaPresentacion.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\bin\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\bin\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.Properties.Resources.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\bin\Debug\Servidores.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\bin\Debug\Servidores.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.Form1.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\bin\Debug\CapaPresentacion.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\bin\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\bin\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\bin\Debug\Servidores.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\bin\Debug\Servidores.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.Form1.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.Properties.Resources.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaPresentacion\obj\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\bin\Debug\CapaPresentacion.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\bin\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\bin\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\bin\Debug\Servidores.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\bin\Debug\Servidores.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\obj\Debug\CapaPresentacion.FrmConsultas.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\obj\Debug\CapaPresentacion.Properties.Resources.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\obj\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\obj\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\bin\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\bin\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacion\bin\Debug\CapaPresentacionConsola.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacionConsola.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.FrmConsultas.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.Properties.Resources.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.exe.config
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacionConsola.exe.config
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.FrmConsultas.resources
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.Properties.Resources.resources
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\bin\Debug\Servidores.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacionConsola.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\bin\Debug\Servidores.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.FrmConsultas.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.Properties.Resources.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacion.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\bin\Debug\Servidores.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\bin\Debug\CapaPresentacionConsola.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\bin\Debug\Servidores.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.FrmConsultas.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.Properties.Resources.resources
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacion\obj\Debug\CapaPresentacion.pdb

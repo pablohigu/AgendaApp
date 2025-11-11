@@ -1,0 +1,74 @@
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\bin\Debug\CapaConsola.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\bin\Debug\CapaConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\bin\Debug\CapaConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\bin\Debug\Servidores.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\bin\Debug\Servidores.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\obj\Debug\CapaPres.AB44C60B.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\obj\Debug\CapaConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaPresentacionConsola\obj\Debug\CapaConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\bin\Debug\Servidores.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\bin\Debug\Servidores.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\obj\Debug\CapaPres.AB44C60B.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\bin\Debug\CapaPresentacionConsola.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\bin\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\bin\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaPresentacionConsola.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPres.AB44C60B.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaPresentacionConsola.exe.config
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPres.AB44C60B.Up2Date
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaPresentacionConsola.exe.config
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\bin\Debug\Servidores.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\bin\Debug\Servidores.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPres.AB44C60B.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Ex11MiAgendaSinNulos\MiAgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Ex11MiAgendaSinNulos\MiAgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Ex11MiAgendaSinNulos\MiAgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.exe
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Ex11MiAgendaSinNulos\MiAgendaAlum\CapaPresentacionConsola\obj\Debug\CapaPresentacionConsola.pdb

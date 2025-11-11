@@ -1,0 +1,81 @@
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaDatos\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaDatos\bin\Debug\Servidores.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaDatos\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaDatos\bin\Debug\Servidores.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Agenda\Agenda\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\María\Desktop\Lanean\ADatos\Agenda\Agenda\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\María\Desktop\Lanean\ADatos\Agenda\Agenda\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\María\Desktop\Lanean\ADatos\Agenda\Agenda\CapaDatos\bin\Debug\Entidades.dll
+C:\Users\María\Desktop\Lanean\ADatos\Agenda\Agenda\CapaDatos\bin\Debug\Servidores.dll
+C:\Users\María\Desktop\Lanean\ADatos\Agenda\Agenda\CapaDatos\bin\Debug\Entidades.pdb
+C:\Users\María\Desktop\Lanean\ADatos\Agenda\Agenda\CapaDatos\bin\Debug\Servidores.pdb
+C:\Users\María\Desktop\Lanean\ADatos\Agenda\Agenda\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\María\Desktop\Lanean\ADatos\Agenda\Agenda\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\María\Desktop\Lanean\ADatos\Agenda\Agenda\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\María\Desktop\Lanean\ADatos\Agenda\Agenda\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\María\Desktop\Lanean\ADatos\Agenda\Agenda\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaDatos\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaDatos\bin\Debug\Servidores.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaDatos\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaDatos\bin\Debug\Servidores.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\Agenda\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaDatos\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaDatos\bin\Debug\Servidores.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaDatos\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaDatos\bin\Debug\Servidores.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\MiAgenda\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaDatos\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaDatos\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaContactos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaDatos\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaDatos\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\AgendaContactos\AgendaContactos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaDatos\bin\Debug\Entidades.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaDatos\bin\Debug\Servidores.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaDatos\bin\Debug\Entidades.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaDatos\bin\Debug\Servidores.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaAlumYBD\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\AgendaSinNulos\AgendaAlum\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Ex11MiAgendaSinNulos\MiAgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Ex11MiAgendaSinNulos\MiAgendaAlum\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Ex11MiAgendaSinNulos\MiAgendaAlum\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\maria\Desktop\Trabajando\Acceso Datos\Ex11MiAgendaSinNulos\MiAgendaAlum\CapaDatos\obj\Debug\CapaDatos.pdb
